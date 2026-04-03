@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="AirportSearchEngine/AirportSearchEngine.vcxproj" />
+  <Project Path="AirportSearchEngine/AirportSearchEngine.vcxproj" Id="1c4348aa-83ec-4ae9-820e-893c7451e559" />
 </Solution>
