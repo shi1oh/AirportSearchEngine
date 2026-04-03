@@ -12,5 +12,6 @@ struct Airport {
 };
 int main()
 {
+	ifstream file("airport-codes.csv");
 }
 
