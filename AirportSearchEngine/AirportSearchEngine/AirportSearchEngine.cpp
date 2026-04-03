@@ -12,6 +12,5 @@ struct Airport {
 };
 int main()
 {
-
 }
 
