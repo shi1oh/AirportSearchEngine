@@ -1,5 +1,6 @@
 #include <iostream>
 #include <fstream>
+#include <vector>
 using namespace std;
 
 struct Airport {
@@ -13,5 +14,11 @@ struct Airport {
 int main()
 {
 	ifstream file("airport-codes.csv");
+	if (!file.is_open()) {
+		cerr << "Failed to open file" << endl;
+		return 1;
+	}
+
+	vector<Airport> airports;
 }
 
