@@ -1,5 +1,6 @@
 #include <iostream>
 #include <fstream>
+#include <vector>
 using namespace std;
 
 struct Airport {
@@ -18,5 +19,6 @@ int main()
 		return 1;
 	}
 
+	vector<Airport> airports;
 }
 
