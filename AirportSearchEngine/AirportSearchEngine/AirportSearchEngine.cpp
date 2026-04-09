@@ -22,5 +22,10 @@ int main()
 
 	vector<Airport> airports;
 	string line;
+	getline(file, line);
+	
+	while (getline(file, line)) {
+		return 1;
+	}
 }
 
