@@ -33,6 +33,30 @@ int main()
 	while (getline(file, line)) {
 		stringstream ss(line);
 		string ident, type, name, elevation_ft, continent, country, region, city, gps_code, local_code, co_ordinates;
+		getline(ss, ident, ',');
+		getline(ss, type, ',');
+		getline(ss, name, ',');
+		getline(ss, elevation_ft, ',');
+		getline(ss, continent, ',');
+		getline(ss, country, ',');
+		getline(ss, region, ',');
+		getline(ss, city, ',');
+		getline(ss, gps_code, ',');
+		getline(ss, local_code, ',');
+		getline(ss, co_ordinates, ',');
+
+		Airport airport;
+		airport.ident = ident;
+		airport.type = type;
+		airport.name = name;
+		airport.elevation_ft = stoi(elevation_ft);
+		airport.continent = continent;
+		airport.country = country;
+		airport.region = region;
+		airport.city = city;
+		airport.gps_code = gps_code;
+		airport.local_code = local_code;
+		airport.co_ordinates = stoi(co_ordinates);
 	}
 }
 
