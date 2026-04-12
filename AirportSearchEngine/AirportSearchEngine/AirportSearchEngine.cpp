@@ -17,7 +17,7 @@ struct Airport {
 	string city;
 	string gps_code;
 	string local_code;
-	int co_ordinates;
+	double co_ordinates;
 };
 
 int main()
@@ -67,7 +67,7 @@ int main()
 		airport.city = city;
 		airport.gps_code = gps_code;
 		airport.local_code = local_code;
-		airport.co_ordinates = stoi(co_ordinates);
+		airport.co_ordinates = stod(co_ordinates);
 
 		//Adds to vector
 		airports.push_back(airport);
