@@ -10,14 +10,16 @@ struct Airport {
 	string ident;
 	string type;
 	string name;
-	int elevation_ft;
+	string elevation_ft;
 	string continent;
 	string country;
 	string region;
 	string city;
+	string icao_code;
+	string iata_code;
 	string gps_code;
 	string local_code;
-	double co_ordinates;
+	string co_ordinates;
 };
 
 int main()
@@ -42,7 +44,7 @@ int main()
 	while (getline(file, line)) {
 		stringstream ss(line);
 		//Creates variable for each category
-		string ident, type, name, elevation_ft, continent, country, region, city, gps_code, local_code, co_ordinates;
+		string ident, type, name, elevation_ft, continent, country, region, city, icao_code, iata_code, gps_code, local_code, co_ordinates;
 		getline(ss, ident, ',');
 		getline(ss, type, ',');
 		getline(ss, name, ',');
@@ -51,6 +53,8 @@ int main()
 		getline(ss, country, ',');
 		getline(ss, region, ',');
 		getline(ss, city, ',');
+		getline(ss, icao_code, ',');
+		getline(ss, iata_code, ',');
 		getline(ss, gps_code, ',');
 		getline(ss, local_code, ',');
 		getline(ss, co_ordinates, ',');
@@ -60,14 +64,16 @@ int main()
 		airport.ident = ident;
 		airport.type = type;
 		airport.name = name;
-		airport.elevation_ft = stoi(elevation_ft);
+		airport.elevation_ft = elevation_ft;
 		airport.continent = continent;
 		airport.country = country;
 		airport.region = region;
 		airport.city = city;
+		airport.icao_code = icao_code;
+		airport.iata_code = iata_code;
 		airport.gps_code = gps_code;
 		airport.local_code = local_code;
-		airport.co_ordinates = stod(co_ordinates);
+		airport.co_ordinates = co_ordinates;
 
 		//Adds to vector
 		airports.push_back(airport);
@@ -85,6 +91,8 @@ int main()
 		cout << airport.country << "|";
 		cout << airport.region << "|";
 		cout << airport.city << "|";
+		cout << airport.icao_code << "|";
+		cout << airport.iata_code << "|";
 		cout << airport.gps_code << "|";
 		cout << airport.local_code << "|";
 		cout << airport.co_ordinates << endl;
