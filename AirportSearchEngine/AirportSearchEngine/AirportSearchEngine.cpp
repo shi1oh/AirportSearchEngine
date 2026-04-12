@@ -75,6 +75,20 @@ int main()
 	//Closes csv file
 	file.close();
 
-
+	//loops through vector and prints airport data
+	for (const auto airport : airports) {
+		cout << airport.ident << "|";
+		cout << airport.type << "|";
+		cout << airport.name << "|";
+		cout << airport.elevation_ft << "|";
+		cout << airport.continent << "|";
+		cout << airport.country << "|";
+		cout << airport.region << "|";
+		cout << airport.city << "|";
+		cout << airport.gps_code << "|";
+		cout << airport.local_code << "|";
+		cout << airport.co_ordinates << endl;
+	}
+	return 0;
 }
 
