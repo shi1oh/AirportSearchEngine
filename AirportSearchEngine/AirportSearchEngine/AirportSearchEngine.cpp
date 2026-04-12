@@ -19,7 +19,7 @@ struct Airport {
 	string iata_code;
 	string gps_code;
 	string local_code;
-	double co_ordinates;
+	string co_ordinates;
 };
 
 int main()
@@ -73,7 +73,7 @@ int main()
 		airport.iata_code = iata_code;
 		airport.gps_code = gps_code;
 		airport.local_code = local_code;
-		airport.co_ordinates = stod(co_ordinates);
+		airport.co_ordinates = co_ordinates;
 
 		//Adds to vector
 		airports.push_back(airport);
