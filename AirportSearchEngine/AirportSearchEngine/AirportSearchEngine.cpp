@@ -10,7 +10,7 @@ struct Airport {
 	string ident;
 	string type;
 	string name;
-	int elevation_ft;
+	string elevation_ft;
 	string continent;
 	string country;
 	string region;
@@ -64,7 +64,7 @@ int main()
 		airport.ident = ident;
 		airport.type = type;
 		airport.name = name;
-		airport.elevation_ft = stoi(elevation_ft);
+		airport.elevation_ft = elevation_ft;
 		airport.continent = continent;
 		airport.country = country;
 		airport.region = region;
