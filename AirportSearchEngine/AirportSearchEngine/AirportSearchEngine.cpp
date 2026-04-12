@@ -57,6 +57,8 @@ int main()
 		airport.gps_code = gps_code;
 		airport.local_code = local_code;
 		airport.co_ordinates = stoi(co_ordinates);
+
+		airports.push_back(airport);
 	}
 }
 
