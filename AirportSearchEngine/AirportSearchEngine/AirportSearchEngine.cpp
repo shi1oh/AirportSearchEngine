@@ -23,7 +23,7 @@ struct Airport {
 };
 void load_data() {
 	//Opens file and has error management for if fails to open file 
-	ifstream file("airport-codes.csv");
+	ifstream file("airports.csv");
 	if (!file.is_open()) {
 		cerr << "Failed to open file" << endl;
 	}
