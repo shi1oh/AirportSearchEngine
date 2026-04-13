@@ -97,6 +97,16 @@ void load_data() {
 }
 int main()
 {
-	load_data();
+	int choice = 0;
+	bool selected = false;
+
+	cout << "Nottingham Skyroute Explorer" << endl;
+	cout << endl;
+	cout << "1) Search by Country Code" << endl;
+	cout << "2) Search by Name" << endl;
+	cout << "3) Search by IATA Code" << endl;
+	cout << endl;
+	cout << "Please select an option";
+	
 }
 
