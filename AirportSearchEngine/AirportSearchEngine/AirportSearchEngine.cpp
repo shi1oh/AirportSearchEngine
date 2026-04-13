@@ -1,6 +1,7 @@
 #include <iostream>
 #include "Load_Data.h"
 #include "AirportSearch.h"
+#include <string>
 using namespace std;
 
 int main()
@@ -25,27 +26,31 @@ int main()
 		if (choice == 1) {
 			selected = true;
 			cout << "Please enter a Country Code: ";
+			cin.ignore();
 			cin >> user;
 			search_by_country(airports, user);
 		}
 
-		if (choice == 2) {
+		else if (choice == 2) {
 			selected = true;
 			cout << "Please enter an Airport Name: ";
-			cin >> user;
+			cin.ignore();
+			getline(cin, user);
 			search_by_name(airports, user);
 		}
 
-		if (choice == 3) {
+		else if (choice == 3) {
 			selected = true;
 			cout << "Please enter an IATA Code: ";
+			cin.ignore();
 			cin >> user;
 			search_by_iata(airports, user);
 		}
 
 		else {
-			cout << "Invalid input. Try Again";
+			cout << "Invalid input. Try Again" << endl;
 			cout << "Please select an option: ";
+			cin.ignore();
 			cin >> choice;
 		}
 
