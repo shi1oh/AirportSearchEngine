@@ -21,14 +21,11 @@ struct Airport {
 	string local_code;
 	string co_ordinates;
 };
-
-int main()
-{
+void load_data() {
 	//Opens file and has error management for if fails to open file 
-	ifstream file("airport-codes.csv");
+	ifstream file("airports.csv");
 	if (!file.is_open()) {
 		cerr << "Failed to open file" << endl;
-		return 1;
 	}
 
 	//Creates a vector to store the airports in
@@ -39,7 +36,7 @@ int main()
 
 	//Skips header
 	getline(file, line);
-	
+
 	//Reads each line and uses stringstream to split line into data that can be parsed.
 	while (getline(file, line)) {
 		stringstream ss(line);
@@ -57,7 +54,7 @@ int main()
 		getline(ss, iata_code, ',');
 		getline(ss, gps_code, ',');
 		getline(ss, local_code, ',');
-		getline(ss, co_ordinates, ',');
+		getline(ss, co_ordinates);
 
 		//Creates Airport object and fills in values for each category
 		Airport airport;
@@ -97,6 +94,9 @@ int main()
 		cout << airport.local_code << "|";
 		cout << airport.co_ordinates << endl;
 	}
-	return 0;
+}
+int main()
+{
+	load_data();
 }
 
