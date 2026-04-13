@@ -1,5 +1,6 @@
 #include <iostream>
 #include "Load_Data.h"
+#include "AirportSearch.h"
 using namespace std;
 
 int main()
@@ -7,6 +8,7 @@ int main()
 	vector<Airport> airports = load_data();
 
 	int choice = 0;
+	string user;
 	bool selected = false;
 
 	cout << "Nottingham Skyroute Explorer" << endl;

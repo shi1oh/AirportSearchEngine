@@ -21,12 +21,18 @@
     <ClCompile Include="Load_Data.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="AirportSearch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Airport.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Load_Data.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AirportSearch.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
