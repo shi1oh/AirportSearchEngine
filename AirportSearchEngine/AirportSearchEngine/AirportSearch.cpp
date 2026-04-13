@@ -10,6 +10,7 @@ void search_by_country(const vector<Airport> airports, const string country) {
 			cout << airport.country << "|";
 			cout << airport.name << "|";
 			cout << airport.iata_code << "|";
+			cout << endl;
 			found = true;
 		}
 	}
@@ -26,6 +27,7 @@ void search_by_name(const vector<Airport> airports, const string name) {
 			cout << airport.name << "|";
 			cout << airport.country << "|";
 			cout << airport.iata_code << "|";
+			cout << endl;
 			found = true;
 		}
 	}
@@ -42,6 +44,7 @@ void search_by_iata(const vector<Airport> airports, const string code) {
 			cout << airport.iata_code << "|";
 			cout << airport.country << "|";
 			cout << airport.name << "|";
+			cout << endl;
 			found = true;
 		}
 	}

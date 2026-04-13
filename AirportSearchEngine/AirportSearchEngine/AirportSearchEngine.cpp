@@ -13,7 +13,7 @@ int main()
 
 	cout << "Nottingham Skyroute Explorer" << endl;
 	cout << endl;
-	cout << "1) Search by Country" << endl;
+	cout << "1) Search by Country Code" << endl;
 	cout << "2) Search by Name" << endl;
 	cout << "3) Search by IATA Code" << endl;
 	cout << endl;
@@ -24,18 +24,21 @@ int main()
 	while (selected == false) {
 		if (choice == 1) {
 			selected = true;
+			cout << "Please enter a Country Code: ";
 			cin >> user;
 			search_by_country(airports, user);
 		}
 
 		if (choice == 2) {
 			selected = true;
+			cout << "Please enter an Airport Name: ";
 			cin >> user;
 			search_by_name(airports, user);
 		}
 
 		if (choice == 3) {
 			selected = true;
+			cout << "Please enter an IATA Code: ";
 			cin >> user;
 			search_by_iata(airports, user);
 		}
