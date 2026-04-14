@@ -62,3 +62,25 @@ vector<Airport> load_data() {
 	file.close();
 	return airports;
 }
+
+void add_airport(const Airport airport) {
+	ofstream file("airports.csv", ios::app);
+	if (!file.is_open()) {
+		cerr << "Failed to open file" << endl;
+	}
+	file << airport.ident << ","
+		<< airport.type << ","
+		<< airport.name << ","
+		<< airport.elevation_ft << ","
+		<< airport.continent << ","
+		<< airport.country << ","
+		<< airport.region << ","
+		<< airport.city << ","
+		<< airport.icao_code << ","
+		<< airport.iata_code << ","
+		<< airport.gps_code << ","
+		<< airport.local_code << ","
+		<< airport.co_ordinates << "," << endl;
+
+	file.close();
+}
