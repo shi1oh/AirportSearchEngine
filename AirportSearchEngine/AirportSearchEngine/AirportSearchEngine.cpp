@@ -1,6 +1,7 @@
 #include <iostream>
 #include "Load_Data.h"
 #include "AirportSearch.h"
+#include "AirportStats.h"
 #include <string>
 using namespace std;
 
@@ -17,6 +18,7 @@ int main()
 	cout << "1) Search by Country Code" << endl;
 	cout << "2) Search by Name" << endl;
 	cout << "3) Search by IATA Code" << endl;
+	cout << "4) Count Airports by type" << endl;
 	cout << endl;
 	cout << "Please select an option: ";
 	
@@ -45,6 +47,11 @@ int main()
 			cin.ignore();
 			cin >> user;
 			search_by_iata(airports, user);
+		}
+
+		else if (choice == 4) {
+			selected = true;
+			count_airport_types(airports);
 		}
 
 		else {
