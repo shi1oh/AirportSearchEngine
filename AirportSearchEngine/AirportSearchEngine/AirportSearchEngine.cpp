@@ -11,6 +11,7 @@ int main()
 
 	int choice = 0;
 	string user;
+	string repeat;
 	bool selected = false;
 
 	cout << "Nottingham Skyroute Explorer" << endl;
@@ -20,46 +21,96 @@ int main()
 	cout << "3) Search by IATA Code" << endl;
 	cout << "4) Count Airports by type" << endl;
 	cout << endl;
-	cout << "Please select an option: ";
-	
-	cin >> choice;
 
 	while (selected == false) {
+		cout << "Please select an option: ";
+		cin >> choice;
+		cout << endl;
+
 		if (choice == 1) {
-			selected = true;
 			cout << "Please enter a Country Code: ";
 			cin.ignore();
 			cin >> user;
 			search_by_country(airports, user);
+			cout << "Would you like to return to main menu: (Y/N): ";
+				cin.ignore();
+				cin >> repeat;
+				if (repeat == "Y") {
+					selected = false;
+				}
+				else if (repeat == "N") {
+					selected = true;
+				}
+				else {
+					cout << "Invalid input. Try Again" << endl;
+					cin.ignore();
+					cin >> repeat;
+				}
 		}
 
 		else if (choice == 2) {
-			selected = true;
 			cout << "Please enter an Airport Name: ";
 			cin.ignore();
 			getline(cin, user);
 			search_by_name(airports, user);
+			cout << "Would you like to return to main menu: (Y/N): ";
+			cin.ignore();
+			cin >> repeat;
+			if (repeat == "Y") {
+				selected = false;
+			}
+			else if (repeat == "N") {
+				selected = true;
+			}
+			else {
+				cout << "Invalid input. Try Again" << endl;
+				cin.ignore();
+				cin >> repeat;
+			}
 		}
 
 		else if (choice == 3) {
-			selected = true;
 			cout << "Please enter an IATA Code: ";
 			cin.ignore();
 			cin >> user;
 			search_by_iata(airports, user);
+			cout << "Would you like to return to main menu: (Y/N): ";
+			cin.ignore();
+			cin >> repeat;
+			if (repeat == "Y") {
+				selected = false;
+			}
+			else if (repeat == "N") {
+				selected = true;
+			}
+			else {
+				cout << "Invalid input. Try Again" << endl;
+				cin.ignore();
+				cin >> repeat;
+			}
 		}
 
 		else if (choice == 4) {
-			selected = true;
 			count_airport_types(airports);
+			cout << "Would you like to return to main menu: (Y/N): ";
+			cin.ignore();
+			cin >> repeat;
+			if (repeat == "Y") {
+				selected = false;
+			}
+			else if (repeat == "N") {
+				selected = true;
+			}
+			else {
+				cout << "Invalid input. Try Again" << endl;
+				cin.ignore();
+				cin >> repeat;
+			}
 		}
 
 		else {
 			cout << "Invalid input. Try Again" << endl;
-			cout << "Please select an option: ";
-			cin.ignore();
-			cin >> choice;
-		}
+			}
 
 		}
 }
