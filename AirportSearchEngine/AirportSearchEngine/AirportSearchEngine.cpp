@@ -5,13 +5,31 @@
 #include <string>
 using namespace std;
 
+bool return_to_menu() {
+	string repeat;
+
+	while (true) {
+		cout << endl << "Would you like to return to main menu: (Y/N): ";
+		cin >> repeat;
+		if (repeat == "Y" || repeat == "y") {
+			return true;
+		}
+		else if (repeat == "N" || repeat == "n") {
+			return false;
+		}
+		else {
+			cout << "Invalid input. Try Again" << endl;
+		}
+	}
+}
+
 int main()
 {
 	vector<Airport> airports = load_data();
 
 	int choice = 0;
 	string user;
-	bool selected = false;
+	bool selected = return_to_menu;
 
 	cout << "Nottingham Skyroute Explorer" << endl;
 	cout << endl;
@@ -20,46 +38,44 @@ int main()
 	cout << "3) Search by IATA Code" << endl;
 	cout << "4) Count Airports by type" << endl;
 	cout << endl;
-	cout << "Please select an option: ";
-	
-	cin >> choice;
 
-	while (selected == false) {
+	while (selected == true) {
+		cout << "Please select an option: ";
+		cin >> choice;
+		cout << endl;
+
 		if (choice == 1) {
-			selected = true;
 			cout << "Please enter a Country Code: ";
 			cin.ignore();
 			cin >> user;
 			search_by_country(airports, user);
+			selected = return_to_menu();
 		}
 
 		else if (choice == 2) {
-			selected = true;
 			cout << "Please enter an Airport Name: ";
 			cin.ignore();
 			getline(cin, user);
 			search_by_name(airports, user);
+			selected = return_to_menu();
 		}
 
 		else if (choice == 3) {
-			selected = true;
 			cout << "Please enter an IATA Code: ";
 			cin.ignore();
 			cin >> user;
 			search_by_iata(airports, user);
+			selected = return_to_menu();
 		}
 
 		else if (choice == 4) {
-			selected = true;
 			count_airport_types(airports);
+			selected = return_to_menu();
 		}
 
 		else {
 			cout << "Invalid input. Try Again" << endl;
-			cout << "Please select an option: ";
-			cin.ignore();
-			cin >> choice;
-		}
+			}
 
 		}
 }
