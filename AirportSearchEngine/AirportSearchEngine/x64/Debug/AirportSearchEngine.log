@@ -1,3 +1,5 @@
 ﻿  AirportSearchEngine.cpp
 C:\Users\evans\OneDrive - Nottingham Trent University\Comp Programming\Project\AirportSearchEngine\AirportSearchEngine\AirportSearchEngine\AirportSearchEngine.cpp(32,16): warning C4305: 'initializing': truncation from 'bool (__cdecl *)(void)' to 'bool'
+  AirportManager.cpp
+  Generating Code...
   AirportSearchEngine.vcxproj -> C:\Users\evans\OneDrive - Nottingham Trent University\Comp Programming\Project\AirportSearchEngine\AirportSearchEngine\x64\Debug\AirportSearchEngine.exe
