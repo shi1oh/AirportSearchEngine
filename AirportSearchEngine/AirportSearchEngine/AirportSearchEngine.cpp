@@ -5,14 +5,31 @@
 #include <string>
 using namespace std;
 
+bool return_to_menu() {
+	string repeat;
+
+	while (true) {
+		cout << endl << "Would you like to return to main menu: (Y/N): ";
+		cin >> repeat;
+		if (repeat == "Y") {
+			return true;
+		}
+		else if (repeat == "N") {
+			return false;
+		}
+		else {
+			cout << "Invalid input. Try Again" << endl;
+		}
+	}
+}
+
 int main()
 {
 	vector<Airport> airports = load_data();
 
 	int choice = 0;
 	string user;
-	string repeat;
-	bool selected = false;
+	bool selected = return_to_menu;
 
 	cout << "Nottingham Skyroute Explorer" << endl;
 	cout << endl;
@@ -22,7 +39,7 @@ int main()
 	cout << "4) Count Airports by type" << endl;
 	cout << endl;
 
-	while (selected == false) {
+	while (selected == true) {
 		cout << "Please select an option: ";
 		cin >> choice;
 		cout << endl;
@@ -32,21 +49,7 @@ int main()
 			cin.ignore();
 			cin >> user;
 			search_by_country(airports, user);
-			cout << endl << "Would you like to return to main menu: (Y/N): ";
-				cin.ignore();
-				cin >> repeat;
-				if (repeat == "Y") {
-					selected = false;
-				}
-				else if (repeat == "N") {
-					selected = true;
-				}
-				else {
-					cout << "Invalid input. Try Again";
-					cout << endl << "Would you like to return to main menu: (Y/N): ";
-					cin.ignore();
-					cin >> repeat;
-				}
+			selected = return_to_menu();
 		}
 
 		else if (choice == 2) {
@@ -54,21 +57,7 @@ int main()
 			cin.ignore();
 			getline(cin, user);
 			search_by_name(airports, user);
-			cout << endl << "Would you like to return to main menu: (Y/N): ";
-			cin.ignore();
-			cin >> repeat;
-			if (repeat == "Y") {
-				selected = false;
-			}
-			else if (repeat == "N") {
-				selected = true;
-			}
-			else {
-				cout << "Invalid input. Try Again";
-				cout << endl << "Would you like to return to main menu: (Y/N): ";
-				cin.ignore();
-				cin >> repeat;
-			}
+			selected = return_to_menu();
 		}
 
 		else if (choice == 3) {
@@ -76,40 +65,12 @@ int main()
 			cin.ignore();
 			cin >> user;
 			search_by_iata(airports, user);
-			cout << endl << "Would you like to return to main menu: (Y/N): ";
-			cin.ignore();
-			cin >> repeat;
-			if (repeat == "Y") {
-				selected = false;
-			}
-			else if (repeat == "N") {
-				selected = true;
-			}
-			else {
-				cout << "Invalid input. Try Again";
-				cout << endl << "Would you like to return to main menu: (Y/N): ";
-				cin.ignore();
-				cin >> repeat;
-			}
+			selected = return_to_menu();
 		}
 
 		else if (choice == 4) {
 			count_airport_types(airports);
-			cout << endl << "Would you like to return to main menu: (Y/N): ";
-			cin.ignore();
-			cin >> repeat;
-			if (repeat == "Y") {
-				selected = false;
-			}
-			else if (repeat == "N") {
-				selected = true;
-			}
-			else {
-				cout << "Invalid input. Try Again";
-				cout << endl << "Would you like to return to main menu: (Y/N): ";
-				cin.ignore();
-				cin >> repeat;
-			}
+			selected = return_to_menu();
 		}
 
 		else {
