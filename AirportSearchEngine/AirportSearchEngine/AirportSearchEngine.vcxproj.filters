@@ -18,7 +18,7 @@
     <ClCompile Include="AirportSearchEngine.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Load_Data.cpp">
+    <ClCompile Include="AirportManager.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="AirportSearch.cpp">
@@ -32,7 +32,7 @@
     <ClInclude Include="Airport.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Load_Data.h">
+    <ClInclude Include="AirportManager.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="AirportSearch.h">

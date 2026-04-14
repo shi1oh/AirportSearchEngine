@@ -130,13 +130,13 @@
     <ClCompile Include="AirportSearch.cpp" />
     <ClCompile Include="AirportSearchEngine.cpp" />
     <ClCompile Include="AirportStats.cpp" />
-    <ClCompile Include="Load_Data.cpp" />
+    <ClCompile Include="AirportManager.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Airport.h" />
     <ClInclude Include="AirportSearch.h" />
     <ClInclude Include="AirportStats.h" />
-    <ClInclude Include="Load_Data.h" />
+    <ClInclude Include="AirportManager.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
