@@ -32,7 +32,7 @@ int main()
 			cin.ignore();
 			cin >> user;
 			search_by_country(airports, user);
-			cout << "Would you like to return to main menu: (Y/N): ";
+			cout << endl << "Would you like to return to main menu: (Y/N): ";
 				cin.ignore();
 				cin >> repeat;
 				if (repeat == "Y") {
@@ -53,7 +53,7 @@ int main()
 			cin.ignore();
 			getline(cin, user);
 			search_by_name(airports, user);
-			cout << "Would you like to return to main menu: (Y/N): ";
+			cout << endl << "Would you like to return to main menu: (Y/N): ";
 			cin.ignore();
 			cin >> repeat;
 			if (repeat == "Y") {
@@ -74,7 +74,7 @@ int main()
 			cin.ignore();
 			cin >> user;
 			search_by_iata(airports, user);
-			cout << "Would you like to return to main menu: (Y/N): ";
+			cout << endl << "Would you like to return to main menu: (Y/N): ";
 			cin.ignore();
 			cin >> repeat;
 			if (repeat == "Y") {
@@ -92,7 +92,7 @@ int main()
 
 		else if (choice == 4) {
 			count_airport_types(airports);
-			cout << "Would you like to return to main menu: (Y/N): ";
+			cout << endl << "Would you like to return to main menu: (Y/N): ";
 			cin.ignore();
 			cin >> repeat;
 			if (repeat == "Y") {
