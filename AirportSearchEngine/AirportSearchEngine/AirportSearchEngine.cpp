@@ -42,7 +42,8 @@ int main()
 					selected = true;
 				}
 				else {
-					cout << "Invalid input. Try Again" << endl;
+					cout << "Invalid input. Try Again";
+					cout << endl << "Would you like to return to main menu: (Y/N): ";
 					cin.ignore();
 					cin >> repeat;
 				}
@@ -63,7 +64,8 @@ int main()
 				selected = true;
 			}
 			else {
-				cout << "Invalid input. Try Again" << endl;
+				cout << "Invalid input. Try Again";
+				cout << endl << "Would you like to return to main menu: (Y/N): ";
 				cin.ignore();
 				cin >> repeat;
 			}
@@ -84,7 +86,8 @@ int main()
 				selected = true;
 			}
 			else {
-				cout << "Invalid input. Try Again" << endl;
+				cout << "Invalid input. Try Again";
+				cout << endl << "Would you like to return to main menu: (Y/N): ";
 				cin.ignore();
 				cin >> repeat;
 			}
@@ -102,7 +105,8 @@ int main()
 				selected = true;
 			}
 			else {
-				cout << "Invalid input. Try Again" << endl;
+				cout << "Invalid input. Try Again";
+				cout << endl << "Would you like to return to main menu: (Y/N): ";
 				cin.ignore();
 				cin >> repeat;
 			}
