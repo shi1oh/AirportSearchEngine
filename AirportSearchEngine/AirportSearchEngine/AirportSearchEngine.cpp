@@ -37,6 +37,7 @@ int main()
 	cout << "2) Search by Name" << endl;
 	cout << "3) Search by IATA Code" << endl;
 	cout << "4) Count Airports by type" << endl;
+	cout << "5) Add a New Airport" << endl;
 	cout << endl;
 
 	while (selected == true) {
@@ -70,6 +71,41 @@ int main()
 
 		else if (choice == 4) {
 			count_airport_types(airports);
+			selected = return_to_menu();
+		}
+
+		else if (choice == 5) {
+			Airport newAirport;
+			cout << "Ident: ";
+			cin >> newAirport.ident;
+			cout << endl << "Type: ";
+			cin >> newAirport.type;
+			cout << endl << "Name: ";
+			cin.ignore();
+			getline(cin, newAirport.name);
+			cout << endl << "Elevation Feet: ";
+			cin >> newAirport.elevation_ft;
+			cout << endl << "Continent: ";
+			cin >> newAirport.continent;
+			cout << endl << "Country Code: ";
+			cin >> newAirport.country;
+			cout << endl << "Region: ";
+			cin >> newAirport.region;
+			cout << endl << "Municipality: ";
+			cin >> newAirport.city;
+			cout << endl << "ICAO Code: ";
+			cin >> newAirport.icao_code;
+			cout << endl << "IATA Code: ";
+			cin >> newAirport.iata_code;
+			cout << endl << "GPS Code: ";
+			cin >> newAirport.gps_code;
+			cout << endl << "Local Code: ";
+			cin >> newAirport.local_code;
+			cout << endl << "Co-Ordinates: ";
+			cin >> newAirport.co_ordinates;
+
+			add_airports(newAirport);
+			vector<Airport> airports = load_data();
 			selected = return_to_menu();
 		}
 
