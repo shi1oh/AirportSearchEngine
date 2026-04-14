@@ -7,10 +7,19 @@ void search_by_country(const vector<Airport> airports, const string country) {
 
 	for (const auto airport : airports) {
 		if (airport.country == country) {
-			cout << airport.country << "|";
-			cout << airport.name << "|";
-			cout << airport.iata_code << "|";
-			cout << endl;
+			cout << "Ident: " << airport.ident << "|";
+			cout << "Type: " << airport.type << "|";
+			cout << "Name: " << airport.name << "|";
+			cout << "Elevation Feet: " << airport.elevation_ft << "|";
+			cout << "Continent: " << airport.continent << "|";
+			cout << "Country Code: " << airport.country << "|";
+			cout << "Region: " << airport.region << "|";
+			cout << "Municipality: " << airport.city << "|";
+			cout << "ICAO Code: " << airport.icao_code << "|";
+			cout << "IATA Code: " << airport.iata_code << "|";
+			cout << "GPS Code: " << airport.gps_code << "|";
+			cout << "Local Code: " << airport.local_code << "|";
+			cout << "Co-Ordainates: " << airport.co_ordinates << endl;
 			found = true;
 		}
 	}
@@ -24,10 +33,19 @@ void search_by_name(const vector<Airport> airports, const string name) {
 
 	for (const auto airport : airports) {
 		if (airport.name == name) {
-			cout << airport.name << "|";
-			cout << airport.country << "|";
-			cout << airport.iata_code << "|";
-			cout << endl;
+			cout << "Ident: " << airport.ident << "|";
+			cout << "Type: " << airport.type << "|";
+			cout << "Name: " << airport.name << "|";
+			cout << "Elevation Feet: " << airport.elevation_ft << "|";
+			cout << "Continent: " << airport.continent << "|";
+			cout << "Country Code: " << airport.country << "|";
+			cout << "Region: " << airport.region << "|";
+			cout << "Municipality: " << airport.city << "|";
+			cout << "ICAO Code: " << airport.icao_code << "|";
+			cout << "IATA Code: " << airport.iata_code << "|";
+			cout << "GPS Code: " << airport.gps_code << "|";
+			cout << "Local Code: " << airport.local_code << "|";
+			cout << "Co-Ordainates: " << airport.co_ordinates << endl;
 			found = true;
 		}
 	}
@@ -41,10 +59,19 @@ void search_by_iata(const vector<Airport> airports, const string code) {
 
 	for (const auto airport : airports) {
 		if (airport.iata_code == code) {
-			cout << airport.iata_code << "|";
-			cout << airport.country << "|";
-			cout << airport.name << "|";
-			cout << endl;
+			cout << "Ident: " << airport.ident << "|";
+			cout << "Type: " << airport.type << "|";
+			cout << "Name: " << airport.name << "|";
+			cout << "Elevation Feet: " << airport.elevation_ft << "|";
+			cout << "Continent: " << airport.continent << "|";
+			cout << "Country Code: " << airport.country << "|";
+			cout << "Region: " << airport.region << "|";
+			cout << "Municipality: " << airport.city << "|";
+			cout << "ICAO Code: " << airport.icao_code << "|";
+			cout << "IATA Code: " << airport.iata_code << "|";
+			cout << "GPS Code: " << airport.gps_code << "|";
+			cout << "Local Code: " << airport.local_code << "|";
+			cout << "Co-Ordainates: " << airport.co_ordinates << endl;
 			found = true;
 		}
 	}
