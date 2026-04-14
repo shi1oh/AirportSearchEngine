@@ -11,10 +11,10 @@ bool return_to_menu() {
 	while (true) {
 		cout << endl << "Would you like to return to main menu: (Y/N): ";
 		cin >> repeat;
-		if (repeat == "Y") {
+		if (repeat == "Y" || repeat == "y") {
 			return true;
 		}
-		else if (repeat == "N") {
+		else if (repeat == "N" || repeat == "n") {
 			return false;
 		}
 		else {
