@@ -63,7 +63,7 @@ vector<Airport> load_data() {
 	return airports;
 }
 
-void add_airport(const Airport airport) {
+void add_airports(const Airport airport) {
 	ofstream file("airports.csv", ios::app);
 	if (!file.is_open()) {
 		cerr << "Failed to open file" << endl;

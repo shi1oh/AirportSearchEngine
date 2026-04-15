@@ -1,4 +1,5 @@
-﻿  AirportSearchEngine.cpp
+﻿  AirportManager.cpp
+  AirportSearchEngine.cpp
 C:\Users\evans\OneDrive - Nottingham Trent University\Comp Programming\Project\AirportSearchEngine\AirportSearchEngine\AirportSearchEngine\AirportSearchEngine.cpp(32,16): warning C4305: 'initializing': truncation from 'bool (__cdecl *)(void)' to 'bool'
-AirportSearchEngine.obj : error LNK2019: unresolved external symbol "void __cdecl add_airports(struct Airport)" (?add_airports@@YAXUAirport@@@Z) referenced in function main
-C:\Users\evans\OneDrive - Nottingham Trent University\Comp Programming\Project\AirportSearchEngine\AirportSearchEngine\x64\Debug\AirportSearchEngine.exe : fatal error LNK1120: 1 unresolved externals
+  Generating Code...
+  AirportSearchEngine.vcxproj -> C:\Users\evans\OneDrive - Nottingham Trent University\Comp Programming\Project\AirportSearchEngine\AirportSearchEngine\x64\Debug\AirportSearchEngine.exe
