@@ -39,6 +39,7 @@ int main()
 	cout << "4) Count Airports by type" << endl;
 	cout << "5) Add a New Airport" << endl;
 	cout << "6) Save and Exit" << endl;
+	cout << "7) Group by Municipality" << endl;
 	cout << endl;
 
 	while (selected == true) {
@@ -113,6 +114,14 @@ int main()
 		else if (choice == 6) {
 			cout << "Saving and Exiting..." << endl;
 			return 0;
+		}
+
+		else if (choice == 7) {
+			cout << "Please enter a Municipality: ";
+			cin.ignore();
+			getline(cin, user);
+			group_by_municipality(airports, user);
+			selected = return_to_menu();
 		}
 
 		else {
