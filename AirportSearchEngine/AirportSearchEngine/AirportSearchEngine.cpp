@@ -105,7 +105,7 @@ int main()
 			cin >> newAirport.co_ordinates;
 
 			add_airports(newAirport);
-			vector<Airport> airports = load_data();
+			airports = load_data();
 			selected = return_to_menu();
 		}
 
