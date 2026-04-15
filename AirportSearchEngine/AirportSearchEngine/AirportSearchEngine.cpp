@@ -38,6 +38,7 @@ int main()
 	cout << "3) Search by IATA Code" << endl;
 	cout << "4) Count Airports by type" << endl;
 	cout << "5) Add a New Airport" << endl;
+	cout << "6) Save and Exit" << endl;
 	cout << endl;
 
 	while (selected == true) {
@@ -107,6 +108,11 @@ int main()
 			add_airports(newAirport);
 			airports = load_data();
 			selected = return_to_menu();
+		}
+
+		else if (choice == 6) {
+			cout << "Saving and Exiting..." << endl;
+			return 0;
 		}
 
 		else {
