@@ -80,7 +80,7 @@ void add_airports(const Airport airport) {
 		<< airport.iata_code << ","
 		<< airport.gps_code << ","
 		<< airport.local_code << ","
-		<< airport.co_ordinates << "," << endl;
+		<< airport.co_ordinates << endl;
 
 	file.close();
 }
