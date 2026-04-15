@@ -11,6 +11,10 @@
       "RelativeMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|solutionrelative:AirportSearchEngine\\AirportManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportStats.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|solutionrelative:AirportSearchEngine\\AirportStats.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportSearch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|solutionrelative:AirportSearchEngine\\AirportSearch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -25,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportStats.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|solutionrelative:AirportSearchEngine\\AirportStats.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportStats.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|solutionrelative:AirportSearchEngine\\AirportStats.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1C4348AA-83EC-4AE9-820E-893C7451E559}|AirportSearchEngine\\AirportSearchEngine.vcxproj|C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportSearch.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -52,14 +52,14 @@
               "RelativeDocumentMoniker": "AirportSearchEngine\\AirportSearchEngine.cpp",
               "ToolTip": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine.cpp",
               "RelativeToolTip": "AirportSearchEngine\\AirportSearchEngine.cpp",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAAAFcAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAE0AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-04-03T20:29:22.753Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "AirportStats.h",
               "DocumentMoniker": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportStats.h",
               "RelativeDocumentMoniker": "AirportSearchEngine\\AirportStats.h",
@@ -67,7 +67,8 @@
               "RelativeToolTip": "AirportSearchEngine\\AirportStats.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-04-14T18:39:35.95Z"
+              "WhenOpened": "2026-04-14T18:39:35.95Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -75,16 +76,16 @@
               "Title": "AirportManager.cpp",
               "DocumentMoniker": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportManager.cpp",
               "RelativeDocumentMoniker": "AirportSearchEngine\\AirportManager.cpp",
-              "ToolTip": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportManager.cpp",
-              "RelativeToolTip": "AirportSearchEngine\\AirportManager.cpp",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportManager.cpp*",
+              "RelativeToolTip": "AirportSearchEngine\\AirportManager.cpp*",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFMAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-04-13T17:20:01.072Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "AirportStats.cpp",
               "DocumentMoniker": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportStats.cpp",
               "RelativeDocumentMoniker": "AirportSearchEngine\\AirportStats.cpp",
@@ -96,7 +97,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "AirportSearch.cpp",
               "DocumentMoniker": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportSearch.cpp",
               "RelativeDocumentMoniker": "AirportSearchEngine\\AirportSearch.cpp",
@@ -120,7 +121,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Airport.h",
               "DocumentMoniker": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\Airport.h",
               "RelativeDocumentMoniker": "AirportSearchEngine\\Airport.h",
@@ -132,7 +133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "AirportManager.h",
               "DocumentMoniker": "C:\\Users\\evans\\OneDrive - Nottingham Trent University\\Comp Programming\\Project\\AirportSearchEngine\\AirportSearchEngine\\AirportSearchEngine\\AirportManager.h",
               "RelativeDocumentMoniker": "AirportSearchEngine\\AirportManager.h",

@@ -68,7 +68,8 @@ void add_airports(const Airport airport) {
 	if (!file.is_open()) {
 		cerr << "Failed to open file" << endl;
 	}
-	file << airport.ident << ","
+	file << endl
+		<< airport.ident << ","
 		<< airport.type << ","
 		<< airport.name << ","
 		<< airport.elevation_ft << ","
@@ -80,7 +81,7 @@ void add_airports(const Airport airport) {
 		<< airport.iata_code << ","
 		<< airport.gps_code << ","
 		<< airport.local_code << ","
-		<< airport.co_ordinates << endl;
+		<< airport.co_ordinates;
 
 	file.close();
 }
